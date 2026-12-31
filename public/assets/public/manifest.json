@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "description": "เกมขับจานสีเงิน 3D แนวไซไฟเหนือจริง ตะลุย 30 โลก 300 ด่าน เลือกยานพาหนะ 50 แบบ อัปเกรดตัวละคร พร้อมดนตรีไซไฟผสมโปรเกรสซีฟร็อก",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "name": "Blue Space",
+  "orientation": "landscape",
+  "scope": "/",
+  "short_name": "Blue Space",
+  "start_url": "/",
+  "theme_color": "#050811",
+  "lang": "en",
+  "id": "/"
+}

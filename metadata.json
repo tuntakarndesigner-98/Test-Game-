@@ -1,0 +1,6 @@
+{
+  "name": "Lunar Disc Odyssey",
+  "description": "เกมขับจานสีเงิน 3D แนวไซไฟเหนือจริง ตะลุย 30 โลก 300 ด่าน เลือกยานพาหนะ 50 แบบ อัปเกรดตัวละคร พร้อมดนตรีไซไฟผสมโปรเกรสซีฟร็อก",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

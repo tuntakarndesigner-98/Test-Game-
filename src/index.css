@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #050811;
+    color: #f1f5f9;
+    font-family: "Noto Sans Thai", "Chakra Petch", sans-serif;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+  }
+}
+
+.font-display {
+  font-family: "Chakra Petch", "Noto Sans Thai", sans-serif;
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", "Chakra Petch", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom slim scrollbar for drawers */
+.cosmic-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+.cosmic-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.cosmic-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.cosmic-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+.cosmic-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(226, 232, 240, 0.55);
+}
+
+/* Safe area helpers for notched Android/iOS */
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+.px-safe {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
+.touch-game {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Subtle range input */
+input[type="range"].cosmic-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(148, 163, 184, 0.25);
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+}
+input[type="range"].cosmic-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 2px solid #dc2626;
+  cursor: pointer;
+}
